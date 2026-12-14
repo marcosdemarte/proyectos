@@ -220,7 +220,7 @@
 
 /* Botones de anterior, siguiente y cerrar más grandes */
 .yarl__portal {
-  --yarl__icon_size: 56px;
+  --yarl__icon_size: 72px;
   --yarl__navigation_button_padding: 24px 12px;
 }
 
@@ -231,7 +231,7 @@
 
 @media (max-width: 1023px) {
   .yarl__portal {
-    --yarl__icon_size: 44px;
+    --yarl__icon_size: 56px;
     --yarl__navigation_button_padding: 16px 4px;
   }
 
