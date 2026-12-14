@@ -13,13 +13,13 @@ export const textos: Record<
   es: {
     verProyecto: "Ver proyecto",
     nuevaVentana: "(se abre en una ventana nueva)",
-    mostrarMas: "Mostrar más",
+    mostrarMas: "Mostrar más proyectos",
     abrirGaleria: "Abrir galería de",
   },
   en: {
     verProyecto: "View project",
     nuevaVentana: "(opens in a new window)",
-    mostrarMas: "Show more",
+    mostrarMas: "Show more projects",
     abrirGaleria: "Open gallery of",
   },
 };
