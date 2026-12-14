@@ -66,47 +66,66 @@
   },
   "en": {
     "title": "Portfolio",
-    "date": "Date",
+    "date": "Launch date",
     "version": "Version",
     "projects": {
       "umbra": {
         "title": "Umbra",
-        "description": "Audiovisual production for Umbra, a film festival short film featuring complex solar eclipse visual effects."
+        "description": "We handled the audiovisual production for Umbra, a piece made for a film festival that stands out for its technical complexity."
       },
       "animacion3d": {
         "title": "3D Animation",
-        "description": "3D rendering and animation projects developed for high-impact visual presentations."
+        "description": "3D rendering and animation projects built for all kinds of visual presentations."
       },
       "tiendabrando": {
-        "title": "Tienda Brando",
-        "description": "Custom e-commerce platform for the construction industry with catalog, shopping cart, and admin dashboard."
+        "title": "Online Store",
+        "description": [
+          "I launched “Tienda Brando,” a catalog of building materials and home fixtures where you can buy things like ceramic tile, porcelain tile, vanities, and faucets, among other products.",
+          "It includes a self-managed system that only the business can access with its own login, where they can add, edit, or remove products, so they can update prices or upload images on their own."
+        ]
       },
       "powerbit": {
-        "title": "Power Bit",
-        "description": "Digital agency platform offering web design, custom software development, automated systems, and digital marketing."
+        "title": "Website",
+        "description": "I founded “Power Bits,” a digital solutions and advertising agency that helps businesses promote their products and services, bring in potential customers, and boost their sales.<br/><br/>The main services include web design, online stores, video content creation, and ad campaigns, among others.<br/><br/>I'm also working AI into these projects to raise the quality and get more done."
       },
       "elcazadorgym": {
-        "title": "El Cazador GYM",
-        "subtitle": "Access credentials",
+        "title": "Web App",
+        "subtitle": "Demo login",
         "dni": "DNI",
         "password": "Password",
-        "description": "Web app for gym members to track physical progress with interactive charts and automated WhatsApp reminders."
+        "description": [
+          "I built a fitness tracking web app for “El Cazador GYM,” designed mainly to be used on your phone.",
+          "It lets you log your body measurements through a form and see an avatar of yourself. Tracking it this way makes it easier to see your progress, and it keeps you committed to your training."
+        ]
       },
       "marcosbrandolinportafolio": {
-        "title": "Marcos Brandolin Portfolio",
-        "description": "Personal developer portfolio built with Next.js featuring projects, tech stack, and experience."
+        "title": "Personal Website",
+        "description": [
+          "I put up my professional portfolio to present myself as a web developer, highlighting my skills, experience, and recent projects.",
+          "The content is aimed at HR professionals, companies, and corporations that want to get to know my work and download my résumé."
+        ]
       },
       "juegounirverso": {
-        "title": "Jurassic Game",
-        "description": "A fresh, interactive browser game inspired by the classic Chrome runner with custom visuals and mechanics."
+        "title": "Video Game",
+        "description": [
+          "I taught a video game development course. To put the tools into practice and test what was learned during the course, we recreated the famous Google Chrome dinosaur game, the one that pops up when there's no internet connection.",
+          "Think you can handle it?",
+          "Test your reflexes and see how far you can go."
+        ]
       },
       "bicicletaselectricas": {
-        "title": "Electric Bicycles",
-        "description": "E-commerce store specialized in urban electric mobility, integrated with MercadoPago and social media ad campaigns."
+        "title": "Online Store",
+        "description": [
+          "I built a catalog of urban mobility products, including electric bikes, regular bikes, scooters, and accessories.",
+          "Purchases can be made through Mercado Pago with credit and debit cards, in installments, or in cash, depending on the available options. Plus, the website works on any device, whether it's a phone, a tablet, or a computer.<br/><br/>To boost the business's sales, I launched a social media ad campaign aimed at a specific audience interested in these products."
+        ]
       },
       "picnic": {
-        "title": "Pic Nic",
-        "description": "Full video content production and social media marketing campaign for a local restaurant."
+        "title": "Promo Video",
+        "description": [
+          "I created content to bring in customers for the “Pic Nic” restaurant, handling the whole production and advertising process.",
+          "The ad campaign racked up a ton of views, beating expectations and getting great engagement from the audience. That helped strengthen the business's online presence and grow its follower base."
+        ]
       }
     }
   }
