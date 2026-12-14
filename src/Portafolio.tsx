@@ -223,6 +223,7 @@ export const Portafolio = ({
       <Lightbox
         open={open}
         close={() => setOpen(false)}
+        labels={textos[lenguaje].galeria}
         slides={galeria}
         index={currentIndex}
         on={{
@@ -253,6 +254,8 @@ export const Portafolio = ({
             <button
               key="galeria-cerrar"
               type="button"
+              title={textos[lenguaje].galeria.Close}
+              aria-label={textos[lenguaje].galeria.Close}
               onClick={() => setOpen(false)}
               className={
                 esVideo === "video"
