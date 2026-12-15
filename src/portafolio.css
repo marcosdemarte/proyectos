@@ -218,7 +218,7 @@
 
 /* ---------- Galería (lightbox) ---------- */
 
-/* Botones de anterior y siguiente: grandes, sobre un círculo con transparencia */
+/* Botones de anterior y siguiente: grandes, sobre un círculo blanco con transparencia */
 .yarl__portal {
   --yarl__icon_size: 84px;
   --yarl__navigation_button_padding: 6px;
@@ -227,7 +227,7 @@
 .yarl__portal .yarl__navigation_prev,
 .yarl__portal .yarl__navigation_next {
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(255, 255, 255, 0.25);
   transition: background 0.2s;
 }
 
@@ -242,7 +242,7 @@
 /* Cerrar: más chico, también sobre un círculo con transparencia */
 .yarl__portal .galeria__cerrar {
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.45);
+  background: rgba(255, 255, 255, 0.25);
   padding: 10px;
   transition: background 0.2s;
 }
@@ -255,7 +255,7 @@
 .yarl__portal .yarl__navigation_prev:hover,
 .yarl__portal .yarl__navigation_next:hover,
 .yarl__portal .galeria__cerrar:hover {
-  background: rgba(0, 0, 0, 0.7);
+  background: rgba(255, 255, 255, 0.4);
 }
 
 @media (max-width: 1023px) {
