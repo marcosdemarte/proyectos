@@ -268,9 +268,12 @@ export const Portafolio = ({
                 height="24"
                 stroke="currentColor"
                 strokeWidth="2"
-                fill="none">
-                <line x1="18" y1="6" x2="6" y2="18"></line>
-                <line x1="6" y1="6" x2="18" y2="18"></line>
+                strokeLinecap="round"
+                fill="none"
+                aria-hidden="true">
+                {/* Un solo trazo para la X: así el cruce del centro no se ve
+                    más opaco que el resto de las líneas */}
+                <path d="M18 6 6 18M6 6l12 12" />
               </svg>
             </button>
           ),
