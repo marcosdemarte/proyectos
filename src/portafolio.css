@@ -227,7 +227,7 @@
 .yarl__portal .yarl__navigation_prev,
 .yarl__portal .yarl__navigation_next {
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.15);
   transition: background 0.2s;
 }
 
@@ -249,7 +249,7 @@
 /* Cerrar: más chico, también sobre un círculo con transparencia */
 .yarl__portal .galeria__cerrar {
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.15);
   padding: 6px;
   transition: background 0.2s;
 }
@@ -262,7 +262,7 @@
 .yarl__portal .yarl__navigation_prev:hover,
 .yarl__portal .yarl__navigation_next:hover,
 .yarl__portal .galeria__cerrar:hover {
-  background: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.28);
 }
 
 @media (max-width: 1023px) {
