@@ -149,7 +149,7 @@ export function getPortafolioProjects(lang: Idioma = "es"): Record<string, Porta
     },
     "7": {
       titulo: t.projects.juegounirverso.title,
-      url: "https://juego-jurasico.vercel.app/",
+      url: "https://juegojurasico.vercel.app/",
       descripcion: parrafos(t.projects.juegounirverso.description),
       imagenes: {
         carpeta: "juego-jurasico",
