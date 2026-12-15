@@ -239,11 +239,18 @@
   margin-right: 16px;
 }
 
+/* El dibujo de la flecha trae mucho espacio vacío alrededor: el margen
+   negativo achica el círculo a la mitad de espacio sin achicar la flecha */
+.yarl__portal .yarl__navigation_prev .yarl__icon,
+.yarl__portal .yarl__navigation_next .yarl__icon {
+  margin: -14px;
+}
+
 /* Cerrar: más chico, también sobre un círculo con transparencia */
 .yarl__portal .galeria__cerrar {
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.25);
-  padding: 10px;
+  padding: 6px;
   transition: background 0.2s;
 }
 
@@ -272,8 +279,13 @@
     margin-right: 8px;
   }
 
+  .yarl__portal .yarl__navigation_prev .yarl__icon,
+  .yarl__portal .yarl__navigation_next .yarl__icon {
+    margin: -10px;
+  }
+
   .yarl__portal .galeria__cerrar {
-    padding: 8px;
+    padding: 5px;
   }
 
   .galeria__cerrar svg {
